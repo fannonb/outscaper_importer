@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+data/
+.superdesign/
+node_modules/
+.next/
+.npm-cache/
+.env*
+!.env.example
